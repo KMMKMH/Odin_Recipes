@@ -1,10 +1,10 @@
 # Odin_Recipes
 Simple HTML only recipes project.
 
-# Description
+## Description
 This project is made following the Odin Project course on HTML. It includes a home pages and 3 recipe pages, which are: a lasagna recipe, a classic biscuit recipe and a midwestern sizzle burger recipe.
 
-# Strutcure
+## Strutcure
 
 ```
 Odin_Recipes/
